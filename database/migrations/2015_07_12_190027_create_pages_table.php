@@ -15,7 +15,7 @@ class CreatePagesTable extends Migration
         Schema::create('pages', function (Blueprint $table) {
             $table->increments('id');
             $table->integer('book_id');
-            $table->integer('page_id');
+            $table->integer('chapter_id');
             $table->string('name');
             $table->string('slug')->indexed();
             $table->longText('html');
