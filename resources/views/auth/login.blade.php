@@ -29,6 +29,7 @@
                 <div class="form-group">
                     <label for="password">Password</label>
                     @include('form/password', ['name' => 'password'])
+                    <span class="block small"><a href="/password/email">Forgot Password?</a></span>
                 </div>
 
                 <div class="from-group">
