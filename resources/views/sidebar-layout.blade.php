@@ -2,16 +2,18 @@
 
 @section('content')
 
-    <div class="faded-small toolbar">
-        <div class="container fluid">
-            <div class="row">
-                @yield('toolbar')
+    <div class="toolbar-container">
+        <div class="faded-small toolbar">
+            <div class="container fluid">
+                <div class="row">
+                    @yield('toolbar')
+                </div>
             </div>
         </div>
     </div>
 
 
-    <div class="flex-fill flex">
+    <div class="flex-fill flex" @yield('container-attrs') >
 
         <div class="sidebar flex print-hidden">
             <div class="scroll-body">
@@ -20,9 +22,7 @@
         </div>
 
         <div class="content flex">
-            <div class="scroll-body">
-                @yield('body')
-            </div>
+            @yield('body')
         </div>
     </div>
 
