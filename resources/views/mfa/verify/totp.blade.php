@@ -8,7 +8,6 @@
     {{ csrf_field() }}
     <input type="text"
            name="code"
-           aria-labelledby="totp-verify-input-details"
            placeholder="Provide your app generated code here"
            class="input-fill-width {{ $errors->has('code') ? 'neg' : '' }}">
     @if($errors->has('code'))
