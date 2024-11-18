@@ -4,7 +4,6 @@ namespace BookStack\Exports\ZipExports;
 
 use Closure;
 use Illuminate\Contracts\Validation\ValidationRule;
-use ZipArchive;
 
 class ZipFileReferenceRule implements ValidationRule
 {
