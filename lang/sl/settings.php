@@ -365,6 +365,7 @@ return [
         'sk' => 'Slovensky',
         'sl' => 'slovenščina',
         'sv' => 'Svenska',
+        'th' => 'ภาษาไทย',
         'tr' => 'Türkçe',
         'uk' => 'Українська',
         'uz' => 'O‘zbekcha',
